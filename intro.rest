@@ -1,4 +1,4 @@
-.. image:: img/test.png
+.. image:: img/test-2.png
 
 ############
 Introduction
