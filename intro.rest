@@ -1,4 +1,4 @@
-.. image:: 02_wechselpilot_rgb_final-02.png
+.. image:: images/02_wechselpilot_rgb_final-02.png
 
 # test2
 
